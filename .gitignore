@@ -1,0 +1,13 @@
+## .NET Build Artifacts
+bin/
+obj/
+*.user
+*.suo
+*.cache
+.vs/
+
+## Rider
+.idea/
+
+## VS Code
+.vscode/
